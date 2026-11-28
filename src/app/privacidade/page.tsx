@@ -79,6 +79,24 @@ export default function PrivacyPage() {
 
         {
           title:
+            "Estatísticas de uso",
+
+          body: (
+            <p>
+              Para saber quais páginas são mais
+              acessadas, usamos o Vercel Web
+              Analytics. Ele não usa cookies de
+              terceiros: identifica a visita por
+              um código gerado a partir da
+              requisição, que é descartado em 24
+              horas, e os relatórios são
+              agregados.
+            </p>
+          ),
+        },
+
+        {
+          title:
             "Cookies",
 
           body: (

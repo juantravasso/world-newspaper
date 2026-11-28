@@ -17,6 +17,10 @@ import {
 } from "@/components";
 
 import {
+  Analytics,
+} from "@vercel/analytics/next";
+
+import {
   SiteFooter,
 } from "@/components/SiteFooter/SiteFooter";
 
@@ -118,6 +122,8 @@ export default function RootLayout({
         {children}
         <SiteFooter />
         {modal}
+        <Analytics />
+
       </body>
     </html>
   );
