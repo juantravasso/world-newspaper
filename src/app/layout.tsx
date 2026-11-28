@@ -16,6 +16,14 @@ import {
   Header,
 } from "@/components";
 
+import {
+  Analytics,
+} from "@vercel/analytics/next";
+
+import {
+  SiteFooter,
+} from "@/components/SiteFooter/SiteFooter";
+
 import "./globals.css";
 
 const uiFont =
@@ -73,7 +81,7 @@ export const metadata:
   },
 
   description:
-    "Acompanhe o que acontece no mundo pelas fontes locais de cada país, com manchetes traduzidas para o português e link para a matéria original.",
+    "Acompanhe o que acontece no mundo pelas fontes locais de cada país, com link para a matéria original.",
 };
 
 type RootLayoutProps =
@@ -112,7 +120,10 @@ export default function RootLayout({
         </Suspense>
 
         {children}
+        <SiteFooter />
         {modal}
+        <Analytics />
+
       </body>
     </html>
   );

@@ -30,8 +30,12 @@ type CustomItem = {
   };
 };
 
+/*
+ * Feeds de jornais grandes passam de 2 MB (Prensa
+ * Libre ~4 MB, com 100 itens e conteúdo completo).
+ */
 const MAX_FEED_BYTES =
-  2_000_000;
+  6_000_000;
 
 const parser =
   new Parser<
