@@ -28,7 +28,7 @@ export default async function Home() {
         <NewsByRegion
           countries={countries}
           title="O mundo pelas fontes de cada país."
-          description="Manchetes dos veículos locais de 55 países, traduzidas para o português, com link para a matéria original."
+          description="Manchetes dos veículos locais de 55 países, no idioma original, com link para a matéria completa."
           exploreTitle="Explore por país"
           defaultRegion="world"
         />
