@@ -15,6 +15,8 @@ const globalForPrisma =
 function createPrismaClient():
   PrismaClient {
   const connectionString =
+    process.env
+      .WORLD_NEWSPAPER_DATABASE_URL ??
     process.env.DATABASE_URL;
 
   if (!connectionString) {

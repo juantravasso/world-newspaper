@@ -53,3 +53,5 @@ skills-lock.json
 
 # Saída regenerável de scripts/audit-*-rss.mjs
 /rss-audit-*.json
+
+.vercel
