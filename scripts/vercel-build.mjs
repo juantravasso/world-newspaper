@@ -25,6 +25,15 @@ console.log(
   }`,
 );
 
+console.log(
+  `[production-build] Database variables: ${
+    process.env
+      .WORLD_NEWSPAPER_DATABASE_URL
+      ? "WORLD_NEWSPAPER_* (Neon integration)"
+      : "DATABASE_URL / DIRECT_URL (manual)"
+  }`,
+);
+
 if (
   isProduction
 ) {
